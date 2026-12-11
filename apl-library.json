@@ -1,0 +1,20 @@
+{
+  "name": "py_radix",
+  "package": "py-radix",
+  "version": "1.0.0",
+  "title": "مكتبة py_radix للغة APL",
+  "description": "مكتبة radix للغة APL. كلمات عربية للغة APL تلف حزمة radix.",
+  "entry": "py_radix_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-radix"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_radix"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_radix"
+}
